@@ -1,0 +1,19 @@
+# Clases compiladas (se generan con compilar.bat)
+out/
+fuentes.txt
+
+# Datos cifrados y llaves secretas: no se suben
+*.cif
+*.llave
+Exportados/
+
+# Guía de estudio personal
+guia/
+
+# Archivos del sistema y de editores
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/
+*.iml
